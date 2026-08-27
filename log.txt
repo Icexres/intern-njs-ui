@@ -1,0 +1,14 @@
+Week1:
+getting to be familiar with organization and the people
+
+Week2:
+Basic Javascript involving arrays objects accessing them loops
+
+Week3:
+Some advanced javascript concepts execution order, priority , microtask and macrotask performance in browser etc.
+
+week 4:
+Learnt about react hooks, use effect usestate basics, other topics like prop drilling, use memo for cache,passing children as function
+
+Week 5:
+exploring ui libraries like material ui chakra ui and tailwind css along with reuseablilty and component making.
