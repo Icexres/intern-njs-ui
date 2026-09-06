@@ -12,3 +12,6 @@ Learnt about react hooks, use effect usestate basics, other topics like prop dri
 
 Week 5:
 exploring ui libraries like material ui chakra ui and tailwind css along with reuseablilty and component making.
+
+Week 6:
+Learnt about Axios and fetch, using Tanstack learna bout caching requested data from api, a jsonplaceholder api was used to learn, learnt about caching and created a paginated table.
