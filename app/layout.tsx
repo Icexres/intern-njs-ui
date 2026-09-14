@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import QueryProvider from "@/providers/QueryProvider";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Redacted } from "next/font/google";
+import ReduxProvider from "@/providers/ReduxProvider";
+
 import "./globals.css";
 
 
@@ -26,9 +28,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <ReduxProvider>
         <QueryProvider>
           {children}
         </QueryProvider>
+        </ReduxProvider>
       </body>
     </html>
   );

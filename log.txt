@@ -15,3 +15,6 @@ exploring ui libraries like material ui chakra ui and tailwind css along with re
 
 Week 6:
 Learnt about Axios and fetch, using Tanstack learna bout caching requested data from api, a jsonplaceholder api was used to learn, learnt about caching and created a paginated table.
+
+week 7:
+Learn about global state management redux and zustand for state management.

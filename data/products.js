@@ -1,0 +1,58 @@
+export const products = [
+  {
+    id: 1,
+    name: "MacBook Pro",
+    category: "Electronics",
+    brand: "Apple",
+    price: 1499,
+  },
+  {
+    id: 2,
+    name: "iPhone 16",
+    category: "Electronics",
+    brand: "Apple",
+    price: 999,
+  },
+  {
+    id: 3,
+    name: "Dell XPS 15",
+    category: "Electronics",
+    brand: "Dell",
+    price: 1299,
+  },
+  {
+    id: 4,
+    name: "Samsung Galaxy S25",
+    category: "Electronics",
+    brand: "Samsung",
+    price: 899,
+  },
+  {
+    id: 5,
+    name: "Nike Air Max",
+    category: "Shoes",
+    brand: "Nike",
+    price: 150,
+  },
+  {
+    id: 6,
+    name: "Adidas Ultraboost",
+    category: "Shoes",
+    brand: "Adidas",
+    price: 180,
+  },
+  {
+    id: 7,
+    name: "Levi's 501",
+    category: "Clothing",
+    brand: "Levi's",
+    price: 80,
+  },
+  {
+    id: 8,
+    name: "Nike Hoodie",
+    category: "Clothing",
+    brand: "Nike",
+    price: 100,
+  },
+];
